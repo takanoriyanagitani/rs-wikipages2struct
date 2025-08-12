@@ -1,0 +1,42 @@
+[package]
+name = "rs-wikipages2struct"
+version = "0.1.0"
+edition = "2024"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "forbid"
+
+[dependencies.quick-xml]
+version = "0"
+default-features = false
+features = [
+	"serde",
+	"serialize",
+]
+
+[dependencies.serde]
+version = "1"
+default-features = false
+features = [
+	"std",
+	"derive",
+]
+
+[dependencies.async-graphql]
+version = "7"
+optional = true
+default-features = false
+features = [
+]
+
+[features]
+default = [
+	"enable-graphql",
+]
+
+enable-graphql = [
+	"async-graphql",
+]
