@@ -3,6 +3,14 @@ name = "rs-wikipages2struct"
 version = "0.1.0"
 edition = "2024"
 
+description = "Converts Wikipedia pages into Rust structs."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-wikipages2struct"
+homepage = "https://github.com/takanoriyanagitani/rs-wikipages2struct"
+documentation = "https://docs.rs/rs-wikipages2struct/latest"
+keywords = ["wikipedia", "xml", "parsing", "serde"]
+categories = ["command-line-utilities", "parsing", "text-processing"]
+
 [lints.rust]
 unsafe_code = "forbid"
 
