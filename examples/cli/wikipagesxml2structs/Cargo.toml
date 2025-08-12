@@ -1,0 +1,12 @@
+[package]
+name = "wikipagesxml2structs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies.rs-wikipages2struct]
+path = "../../.."
+
+[dependencies.serde_json]
+version = "1"
+default-features = false
+features = [ "std" ]
